@@ -1,6 +1,7 @@
 import { z } from 'zod'
 
 export const ConfigSchema = z.record(
+  z.string(),
   z
     .object({
       directories: z
